@@ -1,0 +1,44 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+input
+{
+    border: 3px solid blue;
+    color: red;
+}
+
+input::placeholder
+{
+    color: green;
+}
+
+p
+{
+    color: saddlebrown;
+    font-size: 50px;
+}
+
+p::first-line
+{
+    color: violet;
+}
+
+a{
+    color: violet;
+    font-size: 30px;
+}
+
+a::before
+{
+    content: "$";
+    color: gold;
+}
+
+a::after
+{
+    content: "🤑👨‍👩‍👧‍👦💏🧑‍🎓👨‍💻";
+}

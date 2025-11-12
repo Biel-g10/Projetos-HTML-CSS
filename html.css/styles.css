@@ -1,0 +1,13 @@
+ .box {
+    width: 100px;
+    height: 100px;
+    background-color: gold;
+
+    margin-top: 20px;
+    margin-bottom: 40px;
+    margin-right: 60px;
+    margin-left: 5px;
+    
+    padding: 10px 50px;
+    
+ }

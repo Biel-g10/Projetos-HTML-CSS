@@ -1,0 +1,82 @@
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+*{
+    margin : 0;
+    padding : 0;
+    box-sizing : border-box;
+    font-family: 'poppins', sans-serif; 
+}
+
+header{
+    margin : 47px 42px
+}
+
+.link-header{
+    font-weight : 400;
+    font-size : 14px;
+    line-height : 21px;
+    cursor : pointer;
+    margin-right : 32px;
+    text-align: center;
+    letter-spacing : 0.875px;
+    color: #17233D;
+}
+
+.button-header{
+    background: 	#6FBF44;
+    border-radius: 4px;
+    width: 100px;
+    height: 33px;
+    border: none;
+    cursor: pointer;
+    font-weight: 124;
+    font-size: 16px;
+    line-height: 30px;
+    color: #FFFFFF;
+
+}
+
+.logo-image{
+    width : 500px;
+    height : 500px;
+    margin-left: 100px;
+    display: inline-block;
+}
+
+section{
+    display: inline-block;
+}
+
+h1{
+    font-weight: 700;
+    font-size: 62px;
+    line-height: 82px;
+    color: #161A49;
+    width: 493px;
+    margin-left: 169px;
+}
+
+p{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 33px;
+    color: #4B505A;
+    width: 493px;
+    margin-top: 39px;
+    margin-bottom: 16px;
+    margin-left: 169px;
+}
+
+.link-main{
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 27px;
+    color: #6FBF44;
+    margin-left: 168px;
+    letter-spacing: 1px; 
+}
+
+img{
+    margin: 163px 0px 0px 121px;
+}

@@ -1,0 +1,31 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    width: 8000px;
+    height: 8000px;
+}
+
+
+.div-dad
+{
+    width: 200px;
+    height: 200px;
+    background-color: gold;
+}
+
+.div-son
+{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    ;
+}
+
+.tananana
+{
+    background-color: red;
+    width: 100px;
+    height: 100px;
+}
